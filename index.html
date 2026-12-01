@@ -8,7 +8,7 @@
 <title>قطرة أمل | التبرع بالدم - سنار</title>
 
 <style>
-:root {
+:root{
   --red:#a30d2b;
   --dark:#71091e;
   --light:#fff0f3;
@@ -16,208 +16,147 @@
   --text:#29252a;
   --white:#fff;
 }
-
-* {box-sizing:border-box}
-
-body {
+*{box-sizing:border-box}
+body{
   margin:0;
   font-family:Tahoma,Arial,sans-serif;
   background:var(--bg);
   color:var(--text);
   line-height:1.8;
 }
-
-header {
-  background:linear-gradient(135deg,#c51b3b,#71091e);
+header{
+  background:linear-gradient(135deg,var(--red),var(--dark));
   color:white;
   text-align:center;
-  padding:30px 15px;
+  padding:35px 15px;
 }
-
-.logo {
-  font-size:40px;
-  margin-bottom:0;
-}
-
-header h1 {
-  margin:0;
-  font-size:29px;
-}
-
-header p {margin:5px 0}
-
-nav {
+.drop{font-size:48px}
+header h1{font-size:34px;margin:5px}
+header p{font-size:19px;margin:5px}
+nav{
   display:flex;
-  gap:7px;
+  gap:8px;
+  padding:12px;
   overflow-x:auto;
-  padding:10px;
   background:white;
   position:sticky;
   top:0;
   z-index:10;
   box-shadow:0 2px 8px #0001;
 }
-
-nav button {
-  flex-shrink:0;
+nav button{
   border:0;
-  padding:11px 15px;
-  border-radius:10px;
+  border-radius:13px;
   background:var(--light);
   color:var(--dark);
+  padding:12px 18px;
   font-weight:bold;
+  white-space:nowrap;
   cursor:pointer;
 }
-
-nav button.active {
+nav button.active{
   background:var(--red);
   color:white;
 }
-
-main {
-  max-width:850px;
-  margin:auto;
-  padding:15px;
+main{
+  max-width:950px;
+  margin:22px auto;
+  padding:0 13px;
 }
-
-.page {display:none}
-.page.active {display:block}
-
-.card {
+.page{display:none}
+.page.active{display:block}
+.card{
   background:white;
-  padding:19px;
-  border-radius:16px;
-  margin-bottom:16px;
-  box-shadow:0 3px 12px #0000000c;
+  padding:24px;
+  border-radius:22px;
+  margin-bottom:20px;
+  box-shadow:0 4px 18px #0000000b;
 }
-
-h2 {color:var(--red);margin-top:0}
-h3 {color:var(--dark)}
-
-.verse {
+h2{color:var(--red);margin-top:0}
+h3{color:var(--dark)}
+.verse{
   background:var(--light);
   color:var(--dark);
-  padding:22px 12px;
-  border-radius:13px;
-  text-align:center;
-  font-size:23px;
-  line-height:2;
-}
-
-.hero {
-  background:linear-gradient(135deg,#a30d2b,#71091e);
-  color:white;
-  text-align:center;
-  padding:28px 15px;
+  padding:20px;
   border-radius:16px;
-  margin-bottom:16px;
+  text-align:center;
+  font-size:22px;
+  font-weight:bold;
 }
-
-.hero h2 {color:white;font-size:25px}
-
-.item {
-  background:white;
-  border:1px solid #eee;
-  border-right:4px solid var(--red);
-  padding:13px;
-  margin:11px 0;
-  border-radius:10px;
+.hadith{
+  background:#fff8e8;
+  padding:18px;
+  border-radius:15px;
+  text-align:center;
 }
-
-input,select {
+input,select{
   width:100%;
-  padding:13px;
-  margin:7px 0 15px;
+  padding:14px;
   border:1px solid #ddd;
-  border-radius:9px;
+  border-radius:11px;
+  margin:7px 0 15px;
   font-size:16px;
   background:white;
 }
-
-label {
-  display:block;
-  font-weight:bold;
-}
-
-.primary {
+label{font-weight:bold}
+.primary{
   width:100%;
-  padding:14px;
   border:0;
-  border-radius:10px;
   background:var(--red);
   color:white;
+  padding:15px;
+  border-radius:13px;
   font-size:17px;
   font-weight:bold;
   cursor:pointer;
 }
-
-.primary:disabled {opacity:.6}
-
-.secondary {
-  background:#555;
+.primary:disabled{opacity:.6}
+.item{
+  border:1px solid #eee;
+  padding:16px;
+  border-radius:15px;
+  margin:12px 0;
+  background:#fff;
+}
+.item strong{color:var(--red)}
+.delete{
+  background:#777;
   color:white;
   border:0;
-  padding:10px;
-  border-radius:8px;
+  border-radius:9px;
+  padding:9px 14px;
+  margin-top:10px;
   cursor:pointer;
 }
-
-.message {
-  display:none;
-  padding:12px;
-  border-radius:9px;
-  margin:12px 0;
-}
-
-.success {
-  background:#e6f6e9;
-  color:#17642b;
-}
-
-.error {
-  background:#ffe7e7;
-  color:#a00000;
-}
-
-.small {
+.small{
   color:#777;
   font-size:13px;
 }
-
-.table-wrap {overflow-x:auto}
-
-table {
-  width:100%;
-  border-collapse:collapse;
-  background:white;
-  font-size:14px;
-}
-
-th,td {
-  border:1px solid #eee;
-  padding:10px 7px;
+.status{
   text-align:center;
+  padding:12px;
+  color:#555;
 }
-
-th {
-  background:var(--red);
-  color:white;
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:12px;
 }
-
-footer {
-  background:#71091e;
+.blood{
+  background:var(--light);
+  border-radius:14px;
+  padding:15px;
+  text-align:center;
+  color:var(--dark);
+  font-size:23px;
+  font-weight:bold;
+}
+footer{
+  background:var(--dark);
   color:white;
   text-align:center;
-  padding:23px;
-  margin-top:20px;
-}
-
-footer p {margin:4px}
-
-@media(max-width:480px) {
-  header h1 {font-size:25px}
-  .verse {font-size:20px}
-  main {padding:10px}
+  padding:30px 15px;
+  margin-top:35px;
 }
 </style>
 </head>
@@ -225,565 +164,550 @@ footer p {margin:4px}
 <body>
 
 <header>
-  <div class="logo">🩸</div>
+  <div class="drop">🩸</div>
   <h1>قطرة أمل</h1>
   <p>للتبرع بالدم - سنار</p>
   <p>بقطرة منك... تمنح غيرك أملاً ❤️</p>
 </header>
 
 <nav>
-  <button class="active" data-page="home">الرئيسية</button>
-  <button data-page="register">تسجيل متبرع</button>
-  <button data-page="donors">المتبرعون</button>
-  <button data-page="request">طلب دم</button>
-  <button data-page="requests">طلبات الدم</button>
-  <button data-page="blood">الفصائل</button>
+  <button class="active" onclick="showPage('home',this)">الرئيسية</button>
+  <button onclick="showPage('register',this)">تسجيل متبرع</button>
+  <button onclick="showPage('donors',this)">المتبرعون</button>
+  <button onclick="showPage('request',this)">طلب دم</button>
+  <button onclick="showPage('requests',this)">طلبات الدم</button>
+  <button onclick="showPage('blood',this)">الفصائل</button>
 </nav>
 
 <main>
 
-<!-- 1 الرئيسية -->
+<!-- الرئيسية -->
 <section id="home" class="page active">
 
-  <div class="hero">
-    <h2>أهلاً بك في قطرة أمل</h2>
-    <p>تبرعك بالدم قد يكون سبباً في إنقاذ حياة إنسان.</p>
-  </div>
+<div class="card">
+<h2>مرحباً بكم في قطرة أمل 🩸</h2>
+<p>منصة للتواصل بين المتبرعين والمحتاجين للدم في سنار.</p>
 
-  <div class="card">
-    <h2>آية قرآنية</h2>
-    <div class="verse">
-      وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا
-    </div>
-    <p class="small">سورة المائدة - الآية 32</p>
-  </div>
+<div class="verse">
+وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا
+<p class="small">سورة المائدة - الآية 32</p>
+</div>
 
-  <div class="card">
-    <h2>فضل تفريج الكربات</h2>
-    <p>
-      قال رسول الله ﷺ:
-      «والله في عون العبد ما كان العبد في عون أخيه».
-      رواه مسلم.
-    </p>
-    <p>كن عوناً لغيرك، وساهم في تخفيف معاناة المرضى.</p>
-  </div>
+<div class="hadith">
+<strong>قال رسول الله ﷺ:</strong>
+<p>«والله في عون العبد ما كان العبد في عون أخيه»</p>
+<p class="small">رواه مسلم</p>
+</div>
+</div>
 
-  <div class="card">
-    <h2>لماذا تتبرع بالدم؟</h2>
-    <p>
-      التبرع بالدم عمل إنساني عظيم يساعد في توفير الدم للمرضى
-      الذين يحتاجون إليه.
-    </p>
-    <p>
-      ليس شرطاً أن يتصل بك شخص حتى تتبرع؛ فالدم يُجمع
-      ويُفحص ويُحفظ في بنك الدم، ليكون متاحاً للحالات الطارئة
-      التي لا تتحمل التأخير.
-    </p>
-  </div>
+<div class="card">
+<h2>ليه تتبرع؟ ❤️</h2>
+<p>لأن قطرة دم منك ممكن تكون سبباً في إنقاذ حياة إنسان محتاج.</p>
+<ul>
+<li>مساعدة المرضى المحتاجين للدم.</li>
+<li>المساهمة في توفير مخزون الدم.</li>
+<li>دعم المرضى في الحالات الطارئة والعمليات والولادة.</li>
+<li>نشر روح التعاون والتكافل بين الناس.</li>
+</ul>
+</div>
 
-  <div class="card">
-    <h2>مراحل الدم من بنك الدم للمحتاج</h2>
+<div class="card">
+<h2>ماذا يحدث للدم بعد التبرع؟</h2>
+<p><strong>1- الفحص:</strong> يتم فحص الدم والتأكد من سلامته.</p>
+<p><strong>2- الفصل:</strong> يمكن فصل الدم إلى مكونات مختلفة.</p>
+<p><strong>3- التخزين:</strong> يُحفظ في بنك الدم وفق الشروط الطبية.</p>
+<p><strong>4- الصرف:</strong> يُستخدم للمريض حسب حاجته وبعد الفحوصات اللازمة.</p>
+<p class="small">التبرع لا يعني بالضرورة أن يتصل بك شخص مباشرة؛ بنك الدم ينظم استخدام الوحدات حسب الحاجة.</p>
+</div>
 
-    <div class="item">
-      <h3>1- الفحص</h3>
-      التأكد من سلامة الدم وإجراء الفحوصات الطبية اللازمة.
-    </div>
-
-    <div class="item">
-      <h3>2- الفصل</h3>
-      فصل الدم إلى مكوناته المختلفة حسب الحاجة.
-    </div>
-
-    <div class="item">
-      <h3>3- التخزين</h3>
-      حفظ مكونات الدم في ظروف مناسبة.
-    </div>
-
-    <div class="item">
-      <h3>4- الصرف</h3>
-      صرف الدم للمريض بعد التأكد من التوافق بواسطة بنك الدم.
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>إرشادات التبرع بالدم</h2>
-    <ul>
-      <li>تأكد من أنك بصحة جيدة قبل التبرع.</li>
-      <li>تناول وجبة مناسبة واشرب كمية كافية من الماء.</li>
-      <li>أخبر الطاقم الطبي عن الأدوية والحالات الصحية.</li>
-      <li>اتبع إرشادات الطاقم الطبي قبل وبعد التبرع.</li>
-      <li>الطاقم الطبي هو المسؤول عن تحديد صلاحية التبرع.</li>
-    </ul>
-  </div>
+<div class="card">
+<h2>إرشادات مهمة</h2>
+<ul>
+<li>يجب أن تكون مؤهلاً للتبرع وفق تقييم الطاقم الطبي.</li>
+<li>أخبر الطاقم الطبي بأي معلومات صحية أو أدوية تتناولها.</li>
+<li>لا تتبرع إلا في مركز معتمد.</li>
+<li>قرار قبول المتبرع يرجع للطاقم الطبي.</li>
+</ul>
+</div>
 
 </section>
 
-<!-- 2 تسجيل متبرع -->
+<!-- تسجيل متبرع -->
 <section id="register" class="page">
+<div class="card">
+<h2>تسجيل متبرع جديد 🩸</h2>
 
-  <div class="card">
-    <h2>تسجيل متبرع جديد ❤️</h2>
+<form id="donorForm">
+<label>الاسم</label>
+<input name="name" required placeholder="أدخل الاسم">
 
-    <div id="donorMessage" class="message"></div>
+<label>مكان السكن</label>
+<input name="location" required placeholder="مثلاً: سنار">
 
-    <form id="donorForm">
+<label>فصيلة الدم</label>
+<select name="blood_type" required>
+<option value="">اختر الفصيلة</option>
+<option>O+</option><option>O-</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>AB+</option><option>AB-</option>
+</select>
 
-      <label>اسم المتبرع</label>
-      <input name="name" required placeholder="اكتب اسمك">
+<label>رقم التواصل</label>
+<input name="phone" required type="tel" placeholder="رقم الهاتف">
 
-      <label>مكان السكن في سنار</label>
-      <input name="location" required placeholder="اسم الحي أو المنطقة">
+<label>كلمة سر خاصة بالحذف</label>
+<input name="password" required type="password" minlength="6" placeholder="6 أحرف على الأقل">
 
-      <label>فصيلة الدم</label>
-      <select name="blood_type" required>
-        <option value="">اختر فصيلة الدم</option>
-        <option>O-</option>
-        <option>O+</option>
-        <option>A-</option>
-        <option>A+</option>
-        <option>B-</option>
-        <option>B+</option>
-        <option>AB-</option>
-        <option>AB+</option>
-      </select>
+<p class="small">احتفظ بكلمة السر؛ ستحتاج إليها عند طلب حذف تسجيلك.</p>
 
-      <label>رقم التواصل</label>
-      <input name="phone" type="tel" required placeholder="رقم الهاتف">
-
-      <label>كلمة سر خاصة بالحذف</label>
-      <input name="password" type="password" minlength="6" required>
-
-      <button class="primary">تسجيل متبرع</button>
-    </form>
-
-    <p class="small">
-      كلمة السر مخصصة للتحقق عند طلب حذف السجل.
-    </p>
-    <p class="small">
-      سيظهر رقم التواصل في قائمة المتبرعين، لذلك لا تسجل
-      إلا إذا كنت موافقاً على مشاركته مع المحتاجين للدم.
-    </p>
-  </div>
-
+<button class="primary" type="submit">تسجيل متبرع</button>
+</form>
+<div id="donorMessage" class="status"></div>
+</div>
 </section>
 
-<!-- 3 عرض المتبرعين -->
+<!-- قائمة المتبرعين -->
 <section id="donors" class="page">
-
-  <div class="card">
-    <h2>قائمة المتبرعين</h2>
-    <p>المتبرعون المسجلون في قطرة أمل - سنار</p>
-
-    <button class="primary" id="refreshDonors">
-      تحديث قائمة المتبرعين
-    </button>
-
-    <div id="donorList"></div>
-  </div>
-
+<div class="card">
+<h2>قائمة المتبرعين</h2>
+<p>المتبرعون المسجلون في قطرة أمل - سنار.</p>
+<button class="primary" id="refreshDonors">تحديث قائمة المتبرعين</button>
+<div id="donorsList" class="status">اضغط تحديث قائمة المتبرعين.</div>
+</div>
 </section>
 
-<!-- 4 طلب دم -->
+<!-- طلب دم -->
 <section id="request" class="page">
+<div class="card">
+<h2>تسجيل طلب دم</h2>
 
-  <div class="card">
-    <h2>تسجيل طلب دم</h2>
+<form id="requestForm">
+<label>الفصيلة المطلوبة</label>
+<select name="blood_type" required>
+<option value="">اختر الفصيلة</option>
+<option>O+</option><option>O-</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>AB+</option><option>AB-</option>
+</select>
 
-    <div id="requestMessage" class="message"></div>
+<label>نوع الحالة</label>
+<select name="case_type" required>
+<option value="">اختر نوع الحالة</option>
+<option>طارئة</option>
+<option>عملية</option>
+<option>ولادة</option>
+<option>حالة أخرى</option>
+</select>
 
-    <form id="requestForm">
+<label>التاريخ المطلوب للدم</label>
+<input type="date" name="needed_date" required>
 
-      <label>الفصيلة المطلوبة</label>
-      <select name="blood_type" required>
-        <option value="">اختر الفصيلة</option>
-        <option>O-</option>
-        <option>O+</option>
-        <option>A-</option>
-        <option>A+</option>
-        <option>B-</option>
-        <option>B+</option>
-        <option>AB-</option>
-        <option>AB+</option>
-      </select>
+<label>رقم التواصل</label>
+<input type="tel" name="phone" required placeholder="رقم التواصل">
 
-      <label>نوع الحالة</label>
-      <select name="case_type" required>
-        <option value="">اختر نوع الحالة</option>
-        <option>طارئة</option>
-        <option>عملية</option>
-        <option>ولادة</option>
-        <option>غيرها</option>
-      </select>
+<label>كلمة سر خاصة بالحذف</label>
+<input type="password" name="password" required minlength="6" placeholder="6 أحرف على الأقل">
 
-      <label>تاريخ الحاجة للدم</label>
-      <input type="date" name="needed_date" required>
+<p class="small">احتفظ بكلمة السر إذا أردت حذف طلبك لاحقاً.</p>
 
-      <label>رقم التواصل</label>
-      <input name="phone" type="tel" required>
+<button class="primary" type="submit">إرسال طلب الدم</button>
+</form>
 
-      <label>كلمة سر خاصة بالحذف</label>
-      <input name="password" type="password" minlength="6" required>
-
-      <button class="primary">إرسال طلب الدم</button>
-    </form>
-
-    <div id="matchingDonors"></div>
-
-  </div>
-
+<div id="requestMessage" class="status"></div>
+<div id="matchingDonors"></div>
+</div>
 </section>
 
-<!-- 5 عرض الطلبات -->
+<!-- قائمة الطلبات -->
 <section id="requests" class="page">
-
-  <div class="card">
-    <h2>طلبات الدم المسجلة</h2>
-
-    <button class="primary" id="refreshRequests">
-      تحديث الطلبات
-    </button>
-
-    <div id="requestList"></div>
-  </div>
-
+<div class="card">
+<h2>طلبات الدم المسجلة</h2>
+<button class="primary" id="refreshRequests">تحديث طلبات الدم</button>
+<div id="requestsList" class="status">اضغط تحديث طلبات الدم.</div>
+</div>
 </section>
 
-<!-- 6 الفصائل -->
+<!-- الفصائل -->
 <section id="blood" class="page">
-
-  <div class="card">
-    <h2>جدول توافق فصائل الدم</h2>
-
-    <p>توافق كريات الدم الحمراء:</p>
-
-    <div class="table-wrap">
-      <table>
-        <tr>
-          <th>الفصيلة</th>
-          <th>تعطي لمن</th>
-          <th>تستقبل من</th>
-        </tr>
-
-        <tr><td>O-</td><td>الكل</td><td>O-</td></tr>
-        <tr><td>O+</td><td>O+ A+ B+ AB+</td><td>O- O+</td></tr>
-        <tr><td>A-</td><td>A- A+ AB- AB+</td><td>O- A-</td></tr>
-        <tr><td>A+</td><td>A+ AB+</td><td>O- O+ A- A+</td></tr>
-        <tr><td>B-</td><td>B- B+ AB- AB+</td><td>O- B-</td></tr>
-        <tr><td>B+</td><td>B+ AB+</td><td>O- O+ B- B+</td></tr>
-        <tr><td>AB-</td><td>AB- AB+</td><td>O- A- B- AB-</td></tr>
-        <tr><td>AB+</td><td>AB+</td><td>الكل</td></tr>
-      </table>
-    </div>
-
-    <p class="small">
-      هذا الجدول للتوعية فقط. لا يغني عن فحص التوافق
-      الطبي قبل نقل الدم.
-    </p>
-  </div>
-
+<div class="card">
+<h2>فصائل الدم</h2>
+<div class="grid">
+<div class="blood">O+</div>
+<div class="blood">O-</div>
+<div class="blood">A+</div>
+<div class="blood">A-</div>
+<div class="blood">B+</div>
+<div class="blood">B-</div>
+<div class="blood">AB+</div>
+<div class="blood">AB-</div>
+</div>
+<h3>توافق كريات الدم الحمراء مبدئياً</h3>
+<p><strong>O-:</strong> يستقبل من O- فقط.</p>
+<p><strong>O+:</strong> يستقبل من O- و O+.</p>
+<p><strong>A-:</strong> يستقبل من O- و A-.</p>
+<p><strong>A+:</strong> يستقبل من O- و O+ و A- و A+.</p>
+<p><strong>B-:</strong> يستقبل من O- و B-.</p>
+<p><strong>B+:</strong> يستقبل من O- و O+ و B- و B+.</p>
+<p><strong>AB-:</strong> يستقبل من O- و A- و B- و AB-.</p>
+<p><strong>AB+:</strong> يمكنه الاستقبال من جميع الفصائل.</p>
+<p class="small">هذه معلومات مبدئية عن كريات الدم الحمراء فقط. لا بد من فحص التوافق الطبي قبل نقل الدم، ولا يعتمد على الموقع لاتخاذ قرار نقل الدم.</p>
+</div>
 </section>
 
 </main>
 
 <footer>
-  <h2 style="color:white">🩸 قطرة أمل</h2>
-  <p>للتبرع بالدم - سنار</p>
-  <p>بقطرة منك... تمنح غيرك أملاً</p>
-  <p>معاً من أجل إنقاذ الأرواح ❤️</p>
+<h2 style="color:white">🩸 قطرة أمل</h2>
+<p>للتبرع بالدم - سنار</p>
+<p>بقطرة منك... تمنح غيرك أملاً ❤️</p>
+<p>معاً من أجل إنقاذ الأرواح</p>
 </footer>
 
 <script>
 
-// رابط قاعدة البيانات
+/* رابط قاعدة البيانات المنشور */
 const API_URL =
 "https://script.google.com/macros/s/AKfycbzIZJE9J9xLv69_BYy-Nx3FIbPLsXojOUmjFg4JT1NYhdWXygYgAng9TzqCY42NNHkpyA/exec";
 
-// الانتقال بين الواجهات
-document.querySelectorAll("nav button").forEach(button => {
-  button.addEventListener("click", () => {
 
-    document.querySelectorAll(".page")
-      .forEach(p => p.classList.remove("active"));
+/* الاتصال بقاعدة البيانات */
+async function api(data){
 
-    document.getElementById(button.dataset.page)
-      .classList.add("active");
-
-    document.querySelectorAll("nav button")
-      .forEach(b => b.classList.remove("active"));
-
-    button.classList.add("active");
-
-    if (button.dataset.page === "donors") loadDonors();
-    if (button.dataset.page === "requests") loadRequests();
-  });
-});
-
-// الاتصال بقاعدة البيانات
-async function api(action, data = {}) {
-  const response = await fetch(API_URL, {
-    method: "POST",
-    body: JSON.stringify({
-      action,
-      ...data
-    })
+  const response = await fetch(API_URL,{
+    method:"POST",
+    body:JSON.stringify(data)
   });
 
-  if (!response.ok) {
-    throw new Error("تعذر الاتصال بقاعدة البيانات");
+  if(!response.ok){
+    throw new Error("تعذر الاتصال بالخادم");
   }
 
   return await response.json();
 }
 
-// حماية النصوص المعروضة
-function safe(value) {
-  return String(value ?? "").replace(/[&<>"']/g, c => ({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#39;"
-  })[c]);
+
+/* التنقل بين الصفحات */
+function showPage(page,button){
+
+  document.querySelectorAll(".page").forEach(p=>{
+    p.classList.remove("active");
+  });
+
+  document.getElementById(page).classList.add("active");
+
+  document.querySelectorAll("nav button").forEach(b=>{
+    b.classList.remove("active");
+  });
+
+  if(button) button.classList.add("active");
+
+  window.scrollTo({top:0,behavior:"smooth"});
+
+  if(page==="donors") loadDonors();
+  if(page==="requests") loadRequests();
 }
 
-// الرسائل
-function message(id, text, success = true) {
-  const box = document.getElementById(id);
 
-  box.className = "message " +
-    (success ? "success" : "error");
-
-  box.textContent = text;
-  box.style.display = "block";
-}
-
-// تسجيل المتبرع
+/* تسجيل متبرع */
 document.getElementById("donorForm")
-.addEventListener("submit", async function(e) {
+.addEventListener("submit",async function(e){
 
   e.preventDefault();
 
-  const button = this.querySelector("button");
-  button.disabled = true;
+  const form=this;
+  const message=document.getElementById("donorMessage");
+  const button=form.querySelector("button");
 
-  try {
-    const data = Object.fromEntries(new FormData(this));
+  const data=Object.fromEntries(new FormData(form));
 
-    const result = await api("addDonor", data);
+  button.disabled=true;
+  message.textContent="جاري التسجيل...";
 
-    message(
-      "donorMessage",
-      result.message,
-      result.success
-    );
+  try{
 
-    if (result.success) this.reset();
+    const result=await api({
+      action:"addDonor",
+      ...data
+    });
 
-  } catch(error) {
-    message("donorMessage", "تعذر الاتصال بالخادم", false);
+    message.textContent=result.message || "تم";
+
+    if(result.success){
+      form.reset();
+    }
+
+  }catch(error){
+
+    message.textContent="تعذر الاتصال بالخادم. حاول مرة أخرى.";
+
+  }finally{
+
+    button.disabled=false;
+
   }
 
-  button.disabled = false;
 });
 
-// عرض المتبرعين
-async function loadDonors() {
 
-  const area = document.getElementById("donorList");
+/* تحميل المتبرعين */
+async function loadDonors(){
 
-  area.textContent = "جاري تحميل المتبرعين...";
+  const box=document.getElementById("donorsList");
+  box.textContent="جاري تحميل المتبرعين...";
 
-  try {
+  try{
 
-    const result = await api("listDonors");
+    const result=await api({
+      action:"listDonors"
+    });
 
-    area.innerHTML = "";
+    if(!result.success){
+      throw new Error("فشل تحميل البيانات");
+    }
 
-    if (!result.success || !result.data.length) {
-      area.textContent = "لا يوجد متبرعون مسجلون حالياً.";
+    if(!result.donors || result.donors.length===0){
+      box.textContent="لا يوجد متبرعون مسجلون حتى الآن.";
       return;
     }
 
-    result.data.forEach(d => {
+    box.innerHTML="";
 
-      const item = document.createElement("div");
-      item.className = "item";
+    result.donors.forEach(donor=>{
 
-      item.innerHTML = `
-        <h3>${safe(d.name)}</h3>
-        <p>الفصيلة: <b>${safe(d.blood_type)}</b></p>
-        <p>السكن: ${safe(d.location)}</p>
-        <p>رقم التواصل: ${safe(d.phone)}</p>
-        <button class="secondary delete-donor">
-          حذف السجل
-        </button>
+      const item=document.createElement("div");
+      item.className="item";
+
+      item.innerHTML=`
+        <p><strong>الاسم:</strong> ${escapeHTML(donor.name)}</p>
+        <p><strong>مكان السكن:</strong> ${escapeHTML(donor.location)}</p>
+        <p><strong>الفصيلة:</strong> ${escapeHTML(donor.blood_type)}</p>
+        <p><strong>رقم التواصل:</strong> ${escapeHTML(donor.phone)}</p>
+        <button class="delete">طلب حذف التسجيل</button>
       `;
 
-      item.querySelector(".delete-donor")
-        .addEventListener("click", () => deleteDonor(d.phone));
+      item.querySelector("button").onclick=()=>removeDonor(donor.phone);
 
-      area.appendChild(item);
+      box.appendChild(item);
+
     });
 
-  } catch(error) {
-    area.textContent = "تعذر تحميل قائمة المتبرعين.";
+  }catch(error){
+
+    box.textContent="تعذر تحميل قائمة المتبرعين. تأكد من الاتصال.";
+
   }
+
 }
 
-// تسجيل طلب الدم
+
+/* حذف متبرع */
+async function removeDonor(phone){
+
+  const enteredPhone=prompt("أدخل رقم التواصل المسجل:");
+  if(enteredPhone===null) return;
+
+  const password=prompt("أدخل كلمة سر الحذف:");
+  if(password===null) return;
+
+  try{
+
+    const result=await api({
+      action:"deleteDonor",
+      phone:enteredPhone,
+      password:password
+    });
+
+    alert(result.message || "تم");
+
+    if(result.success) loadDonors();
+
+  }catch(error){
+
+    alert("تعذر الاتصال بالخادم");
+
+  }
+
+}
+
+
+/* تسجيل طلب دم */
 document.getElementById("requestForm")
-.addEventListener("submit", async function(e) {
+.addEventListener("submit",async function(e){
 
   e.preventDefault();
 
-  const button = this.querySelector("button");
-  button.disabled = true;
+  const form=this;
+  const message=document.getElementById("requestMessage");
+  const matching=document.getElementById("matchingDonors");
+  const button=form.querySelector("button");
 
-  const area = document.getElementById("matchingDonors");
-  area.innerHTML = "";
+  const data=Object.fromEntries(new FormData(form));
 
-  try {
+  button.disabled=true;
+  message.textContent="جاري إرسال الطلب...";
+  matching.innerHTML="";
 
-    const data = Object.fromEntries(new FormData(this));
+  try{
 
-    const result = await api("addRequest", data);
+    const result=await api({
+      action:"addRequest",
+      ...data
+    });
 
-    message(
-      "requestMessage",
-      result.message,
-      result.success
-    );
+    message.textContent=result.message || "تم";
 
-    if (result.success) {
+    if(result.success){
 
-      this.reset();
+      form.reset();
 
-      area.innerHTML = "<h3>المتبرعون المتوافقون مبدئياً</h3>";
+      if(result.donors && result.donors.length){
 
-      if (!result.donors || !result.donors.length) {
-        area.innerHTML +=
-          "<p>لا يوجد متبرعون مسجلون بالفصائل المتوافقة حالياً.</p>";
+        matching.innerHTML="<h3>متبرعون بفصائل متوافقة مبدئياً</h3>";
+
+        result.donors.forEach(donor=>{
+
+          const item=document.createElement("div");
+          item.className="item";
+
+          item.innerHTML=`
+            <p><strong>الاسم:</strong> ${escapeHTML(donor.name)}</p>
+            <p><strong>السكن:</strong> ${escapeHTML(donor.location)}</p>
+            <p><strong>الفصيلة:</strong> ${escapeHTML(donor.blood_type)}</p>
+            <p><strong>التواصل:</strong> ${escapeHTML(donor.phone)}</p>
+          `;
+
+          matching.appendChild(item);
+
+        });
+
+      }else{
+
+        matching.textContent="لا توجد متبرعون مسجلون بفصائل متوافقة حالياً.";
+
       }
 
-      (result.donors || []).forEach(d => {
-
-        const item = document.createElement("div");
-        item.className = "item";
-
-        item.innerHTML = `
-          <h3>${safe(d.name)}</h3>
-          <p>الفصيلة: <b>${safe(d.blood_type)}</b></p>
-          <p>السكن: ${safe(d.location)}</p>
-          <p>رقم التواصل: ${safe(d.phone)}</p>
-        `;
-
-        area.appendChild(item);
-      });
     }
 
-  } catch(error) {
-    message("requestMessage", "تعذر الاتصال بالخادم", false);
+  }catch(error){
+
+    message.textContent="تعذر الاتصال بالخادم. حاول مرة أخرى.";
+
+  }finally{
+
+    button.disabled=false;
+
   }
 
-  button.disabled = false;
 });
 
-// عرض طلبات الدم
-async function loadRequests() {
 
-  const area = document.getElementById("requestList");
+/* تحميل طلبات الدم */
+async function loadRequests(){
 
-  area.textContent = "جاري تحميل الطلبات...";
+  const box=document.getElementById("requestsList");
+  box.textContent="جاري تحميل طلبات الدم...";
 
-  try {
+  try{
 
-    const result = await api("listRequests");
+    const result=await api({
+      action:"listRequests"
+    });
 
-    area.innerHTML = "";
+    if(!result.success){
+      throw new Error("فشل تحميل البيانات");
+    }
 
-    if (!result.success || !result.data.length) {
-      area.textContent = "لا توجد طلبات دم حالياً.";
+    if(!result.requests || result.requests.length===0){
+      box.textContent="لا توجد طلبات دم مسجلة.";
       return;
     }
 
-    result.data.forEach(r => {
+    box.innerHTML="";
 
-      const item = document.createElement("div");
-      item.className = "item";
+    result.requests.forEach(request=>{
 
-      item.innerHTML = `
-        <h3>الفصيلة المطلوبة: ${safe(r.blood_type)}</h3>
-        <p>نوع الحالة: ${safe(r.case_type)}</p>
-        <p>تاريخ الحاجة: ${safe(r.needed_date)}</p>
-        <p>رقم التواصل: ${safe(r.phone)}</p>
-        <button class="secondary delete-request">
-          حذف الطلب
-        </button>
+      const item=document.createElement("div");
+      item.className="item";
+
+      item.innerHTML=`
+        <p><strong>الفصيلة المطلوبة:</strong> ${escapeHTML(request.blood_type)}</p>
+        <p><strong>نوع الحالة:</strong> ${escapeHTML(request.case_type)}</p>
+        <p><strong>تاريخ الحاجة:</strong> ${escapeHTML(request.needed_date)}</p>
+        <p><strong>رقم التواصل:</strong> ${escapeHTML(request.phone)}</p>
+        <button class="delete">طلب حذف الطلب</button>
       `;
 
-      item.querySelector(".delete-request")
-        .addEventListener("click", () => deleteRequest(r.phone));
+      item.querySelector("button").onclick=()=>removeRequest(request.phone);
 
-      area.appendChild(item);
+      box.appendChild(item);
+
     });
 
-  } catch(error) {
-    area.textContent = "تعذر تحميل طلبات الدم.";
+  }catch(error){
+
+    box.textContent="تعذر تحميل طلبات الدم. تأكد من الاتصال.";
+
   }
+
 }
 
-// حذف متبرع
-async function deleteDonor(phone) {
 
-  const password = prompt("أدخل كلمة سر الحذف:");
+/* حذف طلب دم */
+async function removeRequest(phone){
 
-  if (!password) return;
+  const enteredPhone=prompt("أدخل رقم التواصل المسجل:");
+  if(enteredPhone===null) return;
 
-  try {
+  const password=prompt("أدخل كلمة سر الحذف:");
+  if(password===null) return;
 
-    const result = await api("deleteDonor", {
-      phone,
-      password
+  try{
+
+    const result=await api({
+      action:"deleteRequest",
+      phone:enteredPhone,
+      password:password
     });
 
-    alert(result.message);
+    alert(result.message || "تم");
 
-    if (result.success) loadDonors();
+    if(result.success) loadRequests();
 
-  } catch(error) {
+  }catch(error){
+
     alert("تعذر الاتصال بالخادم");
+
   }
+
 }
 
-// حذف طلب دم
-async function deleteRequest(phone) {
 
-  const password = prompt("أدخل كلمة سر الحذف:");
-
-  if (!password) return;
-
-  try {
-
-    const result = await api("deleteRequest", {
-      phone,
-      password
-    });
-
-    alert(result.message);
-
-    if (result.success) loadRequests();
-
-  } catch(error) {
-    alert("تعذر الاتصال بالخادم");
-  }
-}
-
-// أزرار التحديث
+/* تحديث القوائم */
 document.getElementById("refreshDonors")
-.addEventListener("click", loadDonors);
+.addEventListener("click",loadDonors);
 
 document.getElementById("refreshRequests")
-.addEventListener("click", loadRequests);
+.addEventListener("click",loadRequests);
+
+
+/* حماية عرض النصوص القادمة من قاعدة البيانات */
+function escapeHTML(value){
+
+  return String(value ?? "").replace(/[&<>"']/g,function(char){
+
+    return {
+      "&":"&amp;",
+      "<":"&lt;",
+      ">":"&gt;",
+      '"':"&quot;",
+      "'":"&#039;"
+    }[char];
+
+  });
+
+}
 
 </script>
 
