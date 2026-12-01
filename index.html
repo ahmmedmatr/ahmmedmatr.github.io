@@ -85,9 +85,22 @@ h3{color:var(--dark)}
 }
 .hadith{
   background:#fff8e8;
-  padding:18px;
+  padding:20px;
   border-radius:15px;
   text-align:center;
+}
+.message-box{
+  background:#fff0f3;
+  border-right:5px solid var(--red);
+  padding:20px;
+  border-radius:14px;
+  margin:18px 0;
+}
+.message-box h3{margin-top:0}
+.message-box p{margin-bottom:0}
+.highlight{
+  color:var(--red);
+  font-weight:bold;
 }
 input,select{
   width:100%;
@@ -186,7 +199,10 @@ footer{
 
 <div class="card">
 <h2>مرحباً بكم في قطرة أمل 🩸</h2>
-<p>منصة للتواصل بين المتبرعين والمحتاجين للدم في سنار.</p>
+<p>
+منصة للتواصل بين المتبرعين والمحتاجين للدم في سنار،
+وهدفنا نشر ثقافة التبرع والمساهمة في توفير الدم للمرضى.
+</p>
 
 <div class="verse">
 وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا
@@ -195,14 +211,23 @@ footer{
 
 <div class="hadith">
 <strong>قال رسول الله ﷺ:</strong>
-<p>«والله في عون العبد ما كان العبد في عون أخيه»</p>
+<p>
+«من نفّس عن مؤمن كربة من كرب الدنيا،
+نفّس الله عنه كربة من كرب يوم القيامة»
+</p>
 <p class="small">رواه مسلم</p>
+<p>
+وهذا من أعظم معاني الرحمة والتعاون ومساعدة الناس عند الشدائد.
+</p>
 </div>
 </div>
 
 <div class="card">
 <h2>ليه تتبرع؟ ❤️</h2>
-<p>لأن قطرة دم منك ممكن تكون سبباً في إنقاذ حياة إنسان محتاج.</p>
+<p>
+لأن قطرة دم منك ممكن تكون سبباً في إنقاذ حياة إنسان محتاج،
+ومساعدتك اليوم قد تصنع فرقاً كبيراً في حياة أسرة كاملة.
+</p>
 <ul>
 <li>مساعدة المرضى المحتاجين للدم.</li>
 <li>المساهمة في توفير مخزون الدم.</li>
@@ -212,12 +237,49 @@ footer{
 </div>
 
 <div class="card">
+<h2>لا تنتظر وقوع الحاجة حتى تفكر في التبرع</h2>
+
+<div class="message-box">
+<h3>كن مستعداً قبل أن تأتي لحظة الاحتياج</h3>
+<p>
+التبرع بالدم ليس أمراً نفكر فيه فقط عندما نسمع عن مريض يحتاج إلى الدم.
+فالحاجة إلى الدم قد تحدث في أي وقت، وفي بعض الأحيان لا يكون هناك وقت كافٍ للبحث عن متبرعين.
+</p>
+</div>
+
+<p>
+قد يحتاج مريض إلى الدم بسبب حادث، أو أثناء عملية جراحية،
+أو بسبب مضاعفات الولادة، أو لعلاج حالة صحية أخرى.
+وفي تلك اللحظات يكون وجود مخزون دم متوفر أمراً مهماً للغاية.
+</p>
+
+<p>
+لذلك فإن التبرع المنتظم من الأشخاص المؤهلين طبياً
+يساعد في توفير الدم قبل حدوث الطوارئ،
+ويجعل بنوك الدم أكثر استعداداً لخدمة المرضى.
+</p>
+
+<p class="highlight">
+لا تجعل التبرع مرتبطاً بوجود شخص تعرفه يحتاج إلى الدم؛
+فقد تكون مساهمتك اليوم عوناً لشخص لا تعرفه، وقد يأتي يوم تحتاج فيه أنت أو أحد أحبائك إلى هذه المساعدة.
+</p>
+
+<p>
+اجعل مساعدة الآخرين ثقافة مستمرة، واسأل مركز التبرع المعتمد عن
+مواعيد التبرع وشروط الأهلية الطبية.
+</p>
+</div>
+
+<div class="card">
 <h2>ماذا يحدث للدم بعد التبرع؟</h2>
 <p><strong>1- الفحص:</strong> يتم فحص الدم والتأكد من سلامته.</p>
 <p><strong>2- الفصل:</strong> يمكن فصل الدم إلى مكونات مختلفة.</p>
 <p><strong>3- التخزين:</strong> يُحفظ في بنك الدم وفق الشروط الطبية.</p>
 <p><strong>4- الصرف:</strong> يُستخدم للمريض حسب حاجته وبعد الفحوصات اللازمة.</p>
-<p class="small">التبرع لا يعني بالضرورة أن يتصل بك شخص مباشرة؛ بنك الدم ينظم استخدام الوحدات حسب الحاجة.</p>
+<p class="small">
+التبرع لا يعني بالضرورة أن يتصل بك شخص مباشرة؛
+بنك الدم ينظم استخدام الوحدات حسب الحاجة.
+</p>
 </div>
 
 <div class="card">
@@ -241,8 +303,8 @@ footer{
 <label>الاسم</label>
 <input name="name" required placeholder="أدخل الاسم">
 
-<label>مكان السكن</label>
-<input name="location" required placeholder="مثلاً: سنار">
+<label>مكان السكن في سنار</label>
+<input name="location" required placeholder="أدخل منطقتك أو حيّك في سنار">
 
 <label>فصيلة الدم</label>
 <select name="blood_type" required>
@@ -352,7 +414,11 @@ footer{
 <p><strong>B+:</strong> يستقبل من O- و O+ و B- و B+.</p>
 <p><strong>AB-:</strong> يستقبل من O- و A- و B- و AB-.</p>
 <p><strong>AB+:</strong> يمكنه الاستقبال من جميع الفصائل.</p>
-<p class="small">هذه معلومات مبدئية عن كريات الدم الحمراء فقط. لا بد من فحص التوافق الطبي قبل نقل الدم، ولا يعتمد على الموقع لاتخاذ قرار نقل الدم.</p>
+<p class="small">
+هذه معلومات مبدئية عن كريات الدم الحمراء فقط.
+لا بد من فحص التوافق الطبي قبل نقل الدم،
+ولا يعتمد على الموقع لاتخاذ قرار نقل الدم.
+</p>
 </div>
 </section>
 
@@ -367,15 +433,13 @@ footer{
 
 <script>
 
-/* رابط قاعدة البيانات المنشور */
 const API_URL =
 "https://script.google.com/macros/s/AKfycbzIZJE9J9xLv69_BYy-Nx3FIbPLsXojOUmjFg4JT1NYhdWXygYgAng9TzqCY42NNHkpyA/exec";
 
 
-/* الاتصال بقاعدة البيانات */
 async function api(data){
 
-  const response = await fetch(API_URL,{
+  const response=await fetch(API_URL,{
     method:"POST",
     body:JSON.stringify(data)
   });
@@ -388,7 +452,6 @@ async function api(data){
 }
 
 
-/* التنقل بين الصفحات */
 function showPage(page,button){
 
   document.querySelectorAll(".page").forEach(p=>{
@@ -410,7 +473,6 @@ function showPage(page,button){
 }
 
 
-/* تسجيل متبرع */
 document.getElementById("donorForm")
 .addEventListener("submit",async function(e){
 
@@ -451,7 +513,6 @@ document.getElementById("donorForm")
 });
 
 
-/* تحميل المتبرعين */
 async function loadDonors(){
 
   const box=document.getElementById("donorsList");
@@ -481,7 +542,7 @@ async function loadDonors(){
 
       item.innerHTML=`
         <p><strong>الاسم:</strong> ${escapeHTML(donor.name)}</p>
-        <p><strong>مكان السكن:</strong> ${escapeHTML(donor.location)}</p>
+        <p><strong>مكان السكن في سنار:</strong> ${escapeHTML(donor.location)}</p>
         <p><strong>الفصيلة:</strong> ${escapeHTML(donor.blood_type)}</p>
         <p><strong>رقم التواصل:</strong> ${escapeHTML(donor.phone)}</p>
         <button class="delete">طلب حذف التسجيل</button>
@@ -502,7 +563,6 @@ async function loadDonors(){
 }
 
 
-/* حذف متبرع */
 async function removeDonor(phone){
 
   const enteredPhone=prompt("أدخل رقم التواصل المسجل:");
@@ -532,7 +592,6 @@ async function removeDonor(phone){
 }
 
 
-/* تسجيل طلب دم */
 document.getElementById("requestForm")
 .addEventListener("submit",async function(e){
 
@@ -573,7 +632,7 @@ document.getElementById("requestForm")
 
           item.innerHTML=`
             <p><strong>الاسم:</strong> ${escapeHTML(donor.name)}</p>
-            <p><strong>السكن:</strong> ${escapeHTML(donor.location)}</p>
+            <p><strong>مكان السكن في سنار:</strong> ${escapeHTML(donor.location)}</p>
             <p><strong>الفصيلة:</strong> ${escapeHTML(donor.blood_type)}</p>
             <p><strong>التواصل:</strong> ${escapeHTML(donor.phone)}</p>
           `;
@@ -603,7 +662,6 @@ document.getElementById("requestForm")
 });
 
 
-/* تحميل طلبات الدم */
 async function loadRequests(){
 
   const box=document.getElementById("requestsList");
@@ -654,7 +712,6 @@ async function loadRequests(){
 }
 
 
-/* حذف طلب دم */
 async function removeRequest(phone){
 
   const enteredPhone=prompt("أدخل رقم التواصل المسجل:");
@@ -684,7 +741,6 @@ async function removeRequest(phone){
 }
 
 
-/* تحديث القوائم */
 document.getElementById("refreshDonors")
 .addEventListener("click",loadDonors);
 
@@ -692,7 +748,6 @@ document.getElementById("refreshRequests")
 .addEventListener("click",loadRequests);
 
 
-/* حماية عرض النصوص القادمة من قاعدة البيانات */
 function escapeHTML(value){
 
   return String(value ?? "").replace(/[&<>"']/g,function(char){
